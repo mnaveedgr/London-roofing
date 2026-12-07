@@ -114,7 +114,7 @@ export function AboutSection({ onQuoteClick }: AboutSectionProps) {
           >
             <div className="sm:col-span-7 group relative overflow-hidden rounded-lg border border-neutral-200 bg-neutral-900 min-h-[300px]">
               <img
-                src="/assets/aistudio/IMG-20260708-WA0450_9adce3e6.jpg"
+                src="./assets/aistudio/IMG-20260708-WA0450_9adce3e6.jpg"
                 alt="London Elite Roofing team completing pitched roof installation on The Wheatsheaf Inn"
                 referrerPolicy="no-referrer"
                 className="w-full h-full lg:h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
@@ -134,7 +134,7 @@ export function AboutSection({ onQuoteClick }: AboutSectionProps) {
             <div className="sm:col-span-5 flex flex-col gap-4">
               <div className="group relative overflow-hidden rounded-lg border border-neutral-200 bg-neutral-900 flex-1 min-h-[180px]">
                 <img
-                  src="/assets/aistudio/IMG-20260708-WA0469_74eea2b6.jpg"
+                  src="./assets/aistudio/IMG-20260708-WA0469_74eea2b6.jpg"
                   alt="Brown interlocking roof tiles with dry hip ridge installation"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"

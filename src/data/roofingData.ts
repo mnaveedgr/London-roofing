@@ -49,7 +49,7 @@ export const COMPANY_INFO = {
   whatsappHref: 'https://wa.me/447367932176',
   email: 'info@londoneliteroofing.co.uk',
   address: '73 Cobbold Road, NW10 9SU, London',
-  logo: '/assets/aistudio/logo__2__0e182b5f.png',
+  logo: './assets/aistudio/logo__2__0e182b5f.png',
   tagline: 'Fully Insured · Free Quotes · Guaranteed Work',
 };
 
@@ -61,7 +61,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     headline: 'Trusted Roofing Specialists Across London',
     description:
       'Over 15 years delivering precision new roof installations, rapid leak diagnostics, flat roofing systems, and 24/7 emergency call-outs for homes and businesses.',
-    image: '/assets/aistudio/london-elite-roofing-hero-1920x1080-1_e4e58fe9.webp',
+    image: './assets/aistudio/london-elite-roofing-hero-1920x1080-1_e4e58fe9.webp',
     imageAlt: 'London Elite Roofing specialist installing dark slate tiles overlooking the London skyline',
     ctaLabel: 'Get Free Quote',
     ctaTarget: '#contact',
@@ -73,7 +73,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     headline: 'Emergency Roof Repairs & Storm Protection',
     description:
       'Severe weather, slipped tiles, or sudden leaks require immediate attention. Our rapid-response team secures your property fast with watertight, lasting repairs.',
-    image: '/assets/aistudio/IMG-20260708-WA0454_7f0f9dc5.jpg',
+    image: './assets/aistudio/IMG-20260708-WA0454_7f0f9dc5.jpg',
     imageAlt: 'Roofing specialist inspecting slate roof valley and lead flashing on a London home',
     ctaLabel: 'Request Urgent Inspection',
     ctaTarget: '#contact',
@@ -85,7 +85,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     headline: 'Complete New Roofs Built to Last Decades',
     description:
       'Full strip-and-re-roof installations using breathable membranes, treated battens, dry-ridge ventilation, and premium slate or terracotta tiles.',
-    image: '/assets/aistudio/154f1dcd-964f-46cd-a3be-f68128d9ed71_a08c83c0.jpeg',
+    image: './assets/aistudio/154f1dcd-964f-46cd-a3be-f68128d9ed71_a08c83c0.jpeg',
     imageAlt: 'Newly completed natural slate roof and dormer installation on a London property',
     ctaLabel: 'Explore Recent Projects',
     ctaTarget: '#projects',
@@ -97,7 +97,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     headline: 'Weatherproof Flat Roofs & Precision Leadwork',
     description:
       'Seamless liquid and membrane flat roofing paired with custom-dressed lead valleys, chimney flashings, and low-maintenance uPVC fascias, soffits, and guttering.',
-    image: '/assets/aistudio/unnamed_68731e19.jpg',
+    image: './assets/aistudio/unnamed_68731e19.jpg',
     imageAlt: 'Seamless grey flat roof installation with chimney flashing overlooking London terraces',
     ctaLabel: 'View Roofing Services',
     ctaTarget: '#services',
@@ -119,8 +119,8 @@ export const SERVICES: RoofingService[] = [
     shortTitle: 'New Roofs',
     summary:
       'Complete pitched roof installations for residential homes, extensions, and commercial buildings across London using natural slate, clay, and interlocking concrete tiles.',
-    emblem: '/assets/aistudio/ChatGPT-Image-11.-Juli-2026-13_23_53_58b3557b.png',
-    photo: '/assets/aistudio/154f1dcd-964f-46cd-a3be-f68128d9ed71_a08c83c0.jpeg',
+    emblem: './assets/aistudio/ChatGPT-Image-11.-Juli-2026-13_23_53_58b3557b.png',
+    photo: './assets/aistudio/154f1dcd-964f-46cd-a3be-f68128d9ed71_a08c83c0.jpeg',
     photoAlt: 'New slate roof installation with dormer cladding',
     highlights: [
       'Full strip, breathable felt membrane & tanalised timber battens',
@@ -139,8 +139,8 @@ export const SERVICES: RoofingService[] = [
     shortTitle: 'Roof Repairs',
     summary:
       'Fast, dependable repair services for roof leaks, slipped or cracked tiles, damaged ridge mortar, storm impact, and preventative structural maintenance.',
-    emblem: '/assets/aistudio/ChatGPT-Image-11.-Juli-2026-13_18_21_bdf300ff.png',
-    photo: '/assets/aistudio/IMG-20260708-WA0650-1_ca0b4e5c.jpg',
+    emblem: './assets/aistudio/ChatGPT-Image-11.-Juli-2026-13_18_21_bdf300ff.png',
+    photo: './assets/aistudio/IMG-20260708-WA0650-1_ca0b4e5c.jpg',
     photoAlt: 'Repaired terracotta tiled roof and lead valley',
     highlights: [
       'Pinpoint leak tracing around valleys, dormers, and roof lights',
@@ -158,8 +158,8 @@ export const SERVICES: RoofingService[] = [
     shortTitle: 'Flat Roofs',
     summary:
       'Specialist flat roof installation, resurfacing, and repairs for extensions, garages, dormers, and commercial roofs built to handle standing water and temperature shifts.',
-    emblem: '/assets/aistudio/ChatGPT-Image-11.-Juli-2026-13_17_26_5594180e.png',
-    photo: '/assets/aistudio/unnamed_68731e19.jpg',
+    emblem: './assets/aistudio/ChatGPT-Image-11.-Juli-2026-13_17_26_5594180e.png',
+    photo: './assets/aistudio/unnamed_68731e19.jpg',
     photoAlt: 'Seamless weatherproof flat roof system in London',
     highlights: [
       'Seamless liquid polyurethane, GRP fibreglass & EPDM rubber membranes',
@@ -177,8 +177,8 @@ export const SERVICES: RoofingService[] = [
     shortTitle: 'Emergency 24/7',
     summary:
       'Roof emergencies happen at any hour. Whether caused by severe storms, fallen branches, or sudden water ingress, our 24/7 team responds rapidly across London.',
-    emblem: '/assets/aistudio/ChatGPT-Image-11.-Juli-2026-13_16_37_9dcc99ec.png',
-    photo: '/assets/aistudio/IMG-20260708-WA0454_7f0f9dc5.jpg',
+    emblem: './assets/aistudio/ChatGPT-Image-11.-Juli-2026-13_16_37_9dcc99ec.png',
+    photo: './assets/aistudio/IMG-20260708-WA0454_7f0f9dc5.jpg',
     photoAlt: 'Roofer carrying out urgent valley and slate inspection in wet weather',
     highlights: [
       'Immediate emergency tarpaulin & temporary weatherproofing',
@@ -196,8 +196,8 @@ export const SERVICES: RoofingService[] = [
     shortTitle: 'Guttering & Fascias',
     summary:
       'Protect brickwork, eaves, and foundations from water damage with precision roofline installation, deep-flow gutter upgrades, fascia replacement, and soffit ventilation.',
-    emblem: '/assets/aistudio/ChatGPT-Image-11.-Juli-2026-13_19_40_862095b2.png',
-    photo: '/assets/aistudio/photo-hero-15_a6781e06.jpg',
+    emblem: './assets/aistudio/ChatGPT-Image-11.-Juli-2026-13_19_40_862095b2.png',
+    photo: './assets/aistudio/photo-hero-15_a6781e06.jpg',
     photoAlt: 'Pitched roof with fitted brown rainwater guttering and downpipes',
     highlights: [
       'Full replacement uPVC fascias, ventilated soffits & bargeboards',
@@ -215,8 +215,8 @@ export const SERVICES: RoofingService[] = [
     shortTitle: 'Leadwork',
     summary:
       'Expert Code 4 and Code 5 milled leadwork creating durable watertight seals around chimneys, roof valleys, box gutters, and abutment walls, alongside full chimney repointing.',
-    emblem: '/assets/aistudio/ChatGPT-Image-11.-Juli-2026-13_23_53_58b3557b.png',
-    photo: '/assets/aistudio/IMG-20260708-WA0593_16ee7059.jpg',
+    emblem: './assets/aistudio/ChatGPT-Image-11.-Juli-2026-13_23_53_58b3557b.png',
+    photo: './assets/aistudio/IMG-20260708-WA0593_16ee7059.jpg',
     photoAlt: 'Slate roof ridge, Velux window, and chimney masonry flashing',
     highlights: [
       'Stepped chimney aprons, back gutters, and lead soakers',
@@ -236,7 +236,7 @@ export const PROJECTS: RoofingProject[] = [
     category: 'Commercial',
     location: 'Greater London',
     scope: 'Complete commercial clay-tile roof refurbishment, chimney brickwork sealing, and timber porch canopy tiling.',
-    image: '/assets/aistudio/IMG-20260708-WA0447-1_ec81082f.jpg',
+    image: './assets/aistudio/IMG-20260708-WA0447-1_ec81082f.jpg',
     imageAlt: 'The Wheatsheaf Inn commercial pitched roof project completed by London Elite Roofing',
   },
   {
@@ -245,7 +245,7 @@ export const PROJECTS: RoofingProject[] = [
     category: 'New Roofs',
     location: 'NW10 · Willesden',
     scope: 'Full slate roof replacement with dry-ridge system, slate-hung dormer cheeks, and lead apron flashing.',
-    image: '/assets/aistudio/154f1dcd-964f-46cd-a3be-f68128d9ed71_a08c83c0.jpeg',
+    image: './assets/aistudio/154f1dcd-964f-46cd-a3be-f68128d9ed71_a08c83c0.jpeg',
     imageAlt: 'New natural slate roof and dormer installation',
   },
   {
@@ -254,7 +254,7 @@ export const PROJECTS: RoofingProject[] = [
     category: 'Slate & Tile',
     location: 'Harrow & Wembley',
     scope: 'Precision natural slate installation with flush roof window flashing and mechanically fixed ridge ventilation.',
-    image: '/assets/aistudio/IMG-20260708-WA0593_16ee7059.jpg',
+    image: './assets/aistudio/IMG-20260708-WA0593_16ee7059.jpg',
     imageAlt: 'Dark slate roof with dry ridge vent and Velux skylight',
   },
   {
@@ -263,7 +263,7 @@ export const PROJECTS: RoofingProject[] = [
     category: 'New Roofs',
     location: 'Acton · West London',
     scope: 'New modern charcoal interlocking roof tiles with crisp dry-verge edging and white uPVC fascia upgrade.',
-    image: '/assets/aistudio/IMG-20260708-WA0569_aca0b6a2.jpg',
+    image: './assets/aistudio/IMG-20260708-WA0569_aca0b6a2.jpg',
     imageAlt: 'Charcoal flat-profile interlocking tile roof installation on scaffold',
   },
   {
@@ -272,7 +272,7 @@ export const PROJECTS: RoofingProject[] = [
     category: 'Slate & Tile',
     location: 'Richmond',
     scope: 'Red-multi interlocking tiles fitted neatly into a custom-dressed lead valley gutter.',
-    image: '/assets/aistudio/IMG-20260708-WA0650-1_ca0b4e5c.jpg',
+    image: './assets/aistudio/IMG-20260708-WA0650-1_ca0b4e5c.jpg',
     imageAlt: 'Terracotta tiled roof meeting a dressed lead valley',
   },
   {
@@ -281,7 +281,7 @@ export const PROJECTS: RoofingProject[] = [
     category: 'Flat Roofs',
     location: 'Central & West London',
     scope: 'Seamless waterproof grey flat roof membrane with dressed chimney flashing and parapet coping.',
-    image: '/assets/aistudio/unnamed_68731e19.jpg',
+    image: './assets/aistudio/unnamed_68731e19.jpg',
     imageAlt: 'Seamless grey flat roof membrane overlooking London terraced houses',
   },
   {
@@ -290,7 +290,7 @@ export const PROJECTS: RoofingProject[] = [
     category: 'Commercial',
     location: 'London',
     scope: 'Full temporary tin-hat scaffolding enclosure ensuring weather-protected plain tile laying.',
-    image: '/assets/aistudio/IMG-20260708-WA0421_41ad0bcc.jpg',
+    image: './assets/aistudio/IMG-20260708-WA0421_41ad0bcc.jpg',
     imageAlt: 'Plain tile heritage roof restoration beneath temporary scaffolding roof',
   },
   {
@@ -299,7 +299,7 @@ export const PROJECTS: RoofingProject[] = [
     category: 'Slate & Tile',
     location: 'Croydon & Bromley',
     scope: 'Weather-tested brown concrete roof tiles with mechanically clamped dry-hip ridge capping.',
-    image: '/assets/aistudio/IMG-20260708-WA0469_74eea2b6.jpg',
+    image: './assets/aistudio/IMG-20260708-WA0469_74eea2b6.jpg',
     imageAlt: 'Brown profiled roof tiles with mechanically fixed hip ridge',
   },
 ];
